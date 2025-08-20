@@ -1,0 +1,23 @@
+.auth-container {
+  max-width: 400px;
+  margin: 30px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+}
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.auth-container input, button {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+.auth-container button {
+  background: #333;
+  color: white;
+  cursor: pointer;
+}
+.auth-container button:hover {
+  background: #555;
+}
